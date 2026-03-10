@@ -1,0 +1,51 @@
+.todoContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    border: 1px solid rgb(215, 210, 210);
+    border-radius: 12px;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    transition: all 300ms;
+}
+
+.todoContainer:hover,
+.todoContainer:focus {
+    transform: scale(1.010);
+}
+
+.todoLeft {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.btnCompleted {
+    border: none;
+    outline: 1px solid gray;
+    width: 24px;
+    height: 24px;
+    border-radius: 100%;
+    cursor: pointer;
+}
+
+.isCompleted {
+    background: rgb(38, 216, 38);
+    outline: 1px solid rgb(38, 216, 38);
+}
+
+.btnRemove {
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    color: red;
+    transition: all 300ms;
+    border-radius: 100%;
+    padding: 12px;
+}
+
+.btnRemove:hover,
+.btnRemove:focus {
+    background: rgb(243, 242, 242);
+    transform: scale(1.010);
+}
